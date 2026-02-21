@@ -1,12 +1,21 @@
-import React, { useState } from 'react';
+import React, { useState,  useEffect} from 'react';
 import '@fortawesome/fontawesome-free/css/all.min.css';
 
 
 const Todos = () => {
     
     const [task, setTask] = useState();
-    const [list, setlist] = useState([]);   //empty array 
-    
+
+    // initialize list from localStorage 
+    const [list, setlist] = useState(() => {
+        const storedTasks = localStorage.getItem("todos");  // get saved data from browser
+        return storedTasks ? JSON.parse(storedTasks) : [];  // if data exists convert to array else empty array
+    });
+
+    // save list to localStorage whenever list changes
+    useEffect(() => {
+        localStorage.setItem("todos", JSON.stringify(list));  // convert array to string before saving
+    }, [list]);  // dependency array → runs when list updates
 
 
     const getInput = (event) =>{
