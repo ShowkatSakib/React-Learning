@@ -6,14 +6,14 @@ import 'bootstrap/dist/css/bootstrap.css';
 import 'milligram/dist/milligram.css'
 import './index.css'
 
-import UserProvider from './context/UserProvider';
+import ThemeProvider from './context/ThemeProvider.jsx';
 
 
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <UserProvider>
+    <ThemeProvider>
       <App />
-    </UserProvider>
+    </ThemeProvider>
   </StrictMode>
 )
