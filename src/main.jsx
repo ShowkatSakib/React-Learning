@@ -6,14 +6,15 @@ import 'bootstrap/dist/css/bootstrap.css';
 import 'milligram/dist/milligram.css'
 import './index.css'
 
-import ThemeProvider from './context/ThemeProvider.jsx';
+//Wrap App With Provider
+import TodoProvider from './context/TodoProvider.jsx';
 
 
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <ThemeProvider>
+    <TodoProvider>
       <App />
-    </ThemeProvider>
+    </TodoProvider>
   </StrictMode>
 )

@@ -1,12 +1,12 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
-//import Todos from "./components/Todos";
-import ChildA from "./components/ChildA";
+import Todos from "./components/Todos";
+
  
 const App = () => { 
 
   return (  
     <div >
-        <ChildA/>
+          <Todos/>
     </div>  
     
 
