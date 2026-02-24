@@ -1,12 +1,12 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
-import Todos from "./components/Todos";
+import UndoRedo from "./components/UndoRedo";
 
  
 const App = () => { 
 
   return (  
     <div >
-          <Todos/>
+          <UndoRedo/>
     </div>  
     
 

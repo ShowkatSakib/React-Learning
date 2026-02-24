@@ -7,14 +7,14 @@ import 'milligram/dist/milligram.css'
 import './index.css'
 
 //Wrap App With Provider
-import TodoProvider from './context/TodoProvider.jsx';
+import UndoRedoProvider from './context/UndoRedoProvider.jsx';
 
 
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <TodoProvider>
+    <UndoRedoProvider>
       <App />
-    </TodoProvider>
+    </UndoRedoProvider>
   </StrictMode>
 )
